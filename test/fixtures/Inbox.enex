@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE en-export SYSTEM "http://xml.evernote.com/pub/evernote-export4.dtd">
+<en-export export-date="20260501T120000Z" application="Evernote" version="10">
+  <note>
+    <title>Attachment Note</title>
+    <created>20240513T201530Z</created>
+    <updated>20240514T201530Z</updated>
+    <tag>archive</tag>
+    <content><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+      <!DOCTYPE en-note SYSTEM "http://xml.evernote.com/pub/enml2.dtd">
+      <en-note>
+        <div>Hello from Evernote</div>
+        <div><en-media type="text/plain" hash="5d41402abc4b2a76b9719d911017c592"/></div>
+      </en-note>
+    ]]></content>
+    <resource>
+      <data encoding="base64">aGVsbG8=</data>
+      <mime>text/plain</mime>
+      <resource-attributes>
+        <file-name>hello.txt</file-name>
+      </resource-attributes>
+    </resource>
+  </note>
+</en-export>

@@ -1,0 +1,30 @@
+{
+  "name": "evernote-exit-archive",
+  "version": "0.1.0",
+  "description": "Local Evernote ENEX and macOS cache archive tool for leaving Evernote.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "evernote-exit": "./src/evernote-exit.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "archive": "node ./src/evernote-exit.mjs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "evernote",
+    "enex",
+    "archive",
+    "markdown",
+    "export",
+    "notes"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

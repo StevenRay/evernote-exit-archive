@@ -1,0 +1,19 @@
+node_modules/
+.DS_Store
+
+# Generated archives and personal Evernote data
+EvernoteArchive/
+EvernoteCacheArchive/
+evernote-export/
+exports/
+archive/
+archives/
+*.enex
+*.enex.zip
+!test/fixtures/*.enex
+
+# Local logs and scratch output
+*.log
+tmp/
+dist/
+coverage/
